@@ -1,0 +1,286 @@
+/* ============================================================ */
+/* REDE DE BACKLINKS - ESTILOS DO PAINEL ADMIN                  */
+/* ============================================================ */
+
+.rede-admin-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Cabeçalho da página */
+.rede-admin-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.rede-admin-header h1 {
+    font-size: 26px;
+    color: #333;
+    margin: 0 0 10px 0;
+    font-weight: 600;
+}
+
+.rede-admin-header p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Cards (blocos de conteúdo) */
+.rede-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: box-shadow 0.3s;
+}
+
+.rede-card:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.rede-card-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 20px 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.rede-card-title .icon {
+    font-size: 20px;
+}
+
+/* Campos do formulário */
+.rede-form-row {
+    margin-bottom: 18px;
+}
+
+.rede-form-row label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.rede-form-row input[type="text"],
+.rede-form-row textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d0d0d0;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+    background: #fafafa;
+}
+
+.rede-form-row input[type="text"]:focus,
+.rede-form-row textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.1);
+}
+
+.rede-form-row textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Botão principal */
+.rede-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+}
+
+.rede-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+    color: #fff;
+}
+
+.rede-btn-center {
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Chave da API */
+.rede-api-key {
+    background: linear-gradient(135deg, #e7f3ff 0%, #d0e7ff 100%);
+    border-left: 4px solid #007bff;
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin-top: 20px;
+}
+
+.rede-api-key strong {
+    display: block;
+    color: #0056b3;
+    font-size: 13px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.rede-api-key code {
+    display: inline-block;
+    background: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: #333;
+    border: 1px solid #b8d4f0;
+    word-break: break-all;
+}
+
+.rede-api-key small {
+    display: block;
+    color: #666;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* Mensagens de sucesso/erro */
+.rede-message {
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rede-message-success {
+    background: #d4edda;
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.rede-message-error {
+    background: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+/* Opções (rodapé / html personalizado) */
+.rede-option {
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.rede-option-active {
+    background: #f0f8ff;
+    border-left: 4px solid #007bff;
+}
+
+.rede-option-optional {
+    background: #fff8e1;
+    border-left: 4px solid #ff9800;
+}
+
+.rede-option h4 {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.rede-option-active h4 {
+    color: #0066cc;
+}
+
+.rede-option-optional h4 {
+    color: #e65100;
+}
+
+.rede-option p {
+    margin: 0;
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Área de código copiável */
+.rede-code-box {
+    position: relative;
+    margin-top: 15px;
+}
+
+.rede-code-box textarea {
+    width: 100%;
+    padding: 12px;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: vertical;
+    box-sizing: border-box;
+    color: #333;
+}
+
+.rede-copy-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 6px 14px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.rede-copy-btn:hover {
+    background: #0056b3;
+}
+
+.rede-code-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.rede-hint {
+    font-size: 12px;
+    color: #888;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #f9f9f9;
+    border-radius: 6px;
+    border-left: 3px solid #ccc;
+}
