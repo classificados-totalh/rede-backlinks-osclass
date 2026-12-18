@@ -120,8 +120,7 @@ $valor_descricao = Params::getParam('descricao');
 ?>
 
 <div style="max-width: 800px; margin: 20px auto; font-family: sans-serif;">
-    
-    
+
     <div style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
         <div>
             <h1 style="margin:0; color: #1a3bb3;">🔗 Rede de Backlinks</h1>
@@ -136,7 +135,7 @@ $valor_descricao = Params::getParam('descricao');
             </button>
         </div>
     </div>
-    
+
     <?php echo $msg_html ?? ''; ?>
 
     <div id="modal-regras" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:99999; justify-content:center; align-items:center; padding: 20px;">
@@ -226,24 +225,7 @@ $valor_descricao = Params::getParam('descricao');
 
             <?php
             $widget_js = '<div id="rede-widget-container"></div>
-<script>
-(function() {
-    fetch("' . osc_plugins_url() . 'rede_backlinks/widget-json.php")
-    .then(r => r.json())
-    .then(data => {
-        if (data.status !== "ok" || !data.sites) return;
-        var html = \'<div style="background:#f9f9f9;padding:20px;border-radius:8px;border:1px solid #e0e0e0;margin-bottom:20px;">\';
-        html += \'<h4 style="margin:0 0 15px 0;color:#333;font-size:15px;font-weight:600;text-align:center;padding-bottom:10px;border-bottom:1px solid #e0e0e0;">🌐 Parceiros da Rede</h4>\';
-        html += \'<ul style="list-style:none;padding:0;margin:0;">\';
-        data.sites.forEach(function(site) {
-            html += \'<li style="margin-bottom:10px;"><a href="\' + site.url + \'" target="_blank" rel="nofollow" style="display:block;padding:10px 15px;background:#fff;color:#0066cc;text-decoration:none;font-size:13px;font-weight:500;border-radius:6px;border:1px solid #e0e0e0;text-align:center;">\' + site.titulo + \'</a></li>\';
-        });
-        html += \'</ul></div>\';
-        document.getElementById("rede-widget-container").innerHTML = html;
-    })
-    .catch(e => console.log("Rede Backlinks:", e));
-})();
-</script>';
+<script src="' . osc_plugins_url() . 'rede_backlinks/assets/widget-slider.js"></script>';
             ?>
             <div style="margin-top: 10px;">
                 <textarea readonly onclick="this.select();" rows="6" style="width:100%; font-family:monospace; font-size:12px; padding:10px; border:1px solid #ccc; border-radius:4px;"><?php echo htmlspecialchars($widget_js); ?></textarea>
