@@ -11,7 +11,7 @@ if (defined('OC_ADMIN') && OC_ADMIN) {
 // CONFIGURAÇÕES
 // ============================================================
 $cache_tempo = 3600;
-$sites_por_vez = 3;
+$sites_por_vez = 7;
 $velocidade_slider = 3000;
 
 // ============================================================
