@@ -53,7 +53,8 @@ if (!empty($cache_links) && !empty($ultima_atualizacao)) {
 if (!$cache_valido) {
     // A constante já foi definida pelo config.php (carregado via index.php)
     $chave_mestra = REDE_BACKLINKS_MASTER_KEY;
-    $api_url = 'https://classificados-totalh.com.br/api/listar.php?chave=' . urlencode($chave) . '&limite=5&chave_mestra=' . urlencode($chave_mestra);
+    // limite=20 para permitir variedade real no widget (que exibe 5 por vez)
+    $api_url = 'https://classificados-totalh.com.br/api/listar.php?chave=' . urlencode($chave) . '&limite=20&chave_mestra=' . urlencode($chave_mestra);
 
     $ch = curl_init($api_url);
     curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
@@ -67,7 +68,6 @@ if (!$cache_valido) {
         $sites_api = json_decode($resposta, true);
 
         if (isset($sites_api['status']) && $sites_api['status'] === 'erro') {
-            // Se a API retornar erro (ex: chave inválida porque foi deletada), limpa a tabela do cliente
             $comm->query("DELETE FROM " . DB_TABLE_PREFIX . "rede_backlinks WHERE id = " . (int)$id_registro);
             echo json_encode(['status' => 'vazio']);
             exit;
